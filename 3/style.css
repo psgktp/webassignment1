@@ -1,0 +1,13 @@
+body { font-family: 'Segoe UI', Roboto, sans-serif; margin: 0; background: #fafaf9; color: #44403c; text-align: center; }
+header { background: #1c1917; color: white; padding: 25px; }
+nav { background: #44403c; padding: 10px; }
+nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: 600; }
+.hero { background: #78716c; color: white; padding: 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+.col { width: 22%; display: inline-block; border: 1px solid #e7e5e4; margin: 1%; background: white; padding: 10px; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); vertical-align: top; box-sizing: border-box; }
+.col img { border-radius: 4px; }
+.offers { background: #fef3c7; border: 2px dashed #d97706; margin: 20px auto; padding: 20px; max-width: 600px; border-radius: 8px; }
+.badge { background: #ef4444; color: white; padding: 6px 12px; border-radius: 20px; font-weight: 600; display: inline-block; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+footer { background: #1c1917; color: white; padding: 15px; margin-top: 30px; }
+button { background: #d97706; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-weight: 600; }
+@media (max-width: 600px) { .col { width: 96%; margin: 2%; } }

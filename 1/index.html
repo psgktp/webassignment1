@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WWW Fundamentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>World Wide Web Fundamentals</h1>
+    <nav>
+        <a href="#internet">Internet</a> | <a href="#network">Network</a> | <a href="#url">URL</a> | <a href="#domain">Domain</a> | <a href="#browser-server">Browser/Server</a> | <a href="#working">Working</a> | <a href="#scripting">Scripting</a>
+    </nav>
+    <section id="internet">
+        <h2>1. Internet Overview</h2>
+        <p>The Internet is a global network of computers communicating via standard protocols (ARPANET, 1969).</p>
+    </section>
+    <section id="network">
+        <h2>2. Fundamental Computer Network Concepts</h2>
+        <p><b>IP Address:</b> Unique device identifier. <b>Packets:</b> Small data blocks. <b>Protocols:</b> Rules like HTTP. <b>DNS:</b> Maps domains to IPs.</p>
+    </section>
+    <section id="url">
+        <h2>3. URL Structure</h2>
+        <table border="1" cellpadding="4">
+            <tr><th>Component</th><th>Part</th><th>Meaning</th></tr>
+            <tr><td>Protocol</td><td>https://</td><td>Data rules</td></tr>
+            <tr><td>Domain</td><td>google.com</td><td>Server name</td></tr>
+        </table>
+    </section>
+    <section id="domain">
+        <h2>4. Domain Name</h2>
+        <p>Readable address (e.g. google.com) resolved to IP by DNS.</p>
+        <pre>Client Request --(google.com)--> DNS Server --> IP Address</pre>
+    </section>
+    <section id="browser-server">
+        <h2>5. Web Browsers & Web Servers</h2>
+        <table border="1" cellpadding="4">
+            <tr><th>Browser (Client)</th><th>Web Server (Server)</th></tr>
+            <tr><td>Chrome, Firefox</td><td>Apache, Nginx</td></tr>
+        </table>
+    </section>
+    <section id="working">
+        <h2>6. Working Principle</h2>
+        <pre>Browser --1. HTTP Request (GET) --> Server --2. HTTP Response (Files) --> Browser</pre>
+    </section>
+    <section id="scripting">
+        <h2>7. Client-side vs Server-side Scripting</h2>
+        <table border="1" cellpadding="4">
+            <tr><th>Client-side</th><th>Server-side</th></tr>
+            <tr><td>Runs in browser (JavaScript)</td><td>Runs on server (PHP, Node.js)</td></tr>
+        </table>
+        
+        <h3>Scripting Demo</h3>
+        <input type="text" id="stuName" placeholder="Enter Student Name">
+        <button onclick="showStu()">Check Admission</button>
+        <p id="stuResult"></p>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Billing System</h2>
+        <input type="number" id="q1" placeholder="Qty 1"> <input type="number" id="p1" placeholder="Price 1"><br>
+        <input type="number" id="q2" placeholder="Qty 2"> <input type="number" id="p2" placeholder="Price 2"><br>
+        <input type="number" id="q3" placeholder="Qty 3"> <input type="number" id="p3" placeholder="Price 3"><br>
+        <button onclick="bill()">Generate Bill</button>
+        <p>Subtotal: ₹<span id="sub"></span></p>
+        <p>Discount: ₹<span id="disc"></span></p>
+        <p>Total Payable: ₹<span id="pay"></span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
